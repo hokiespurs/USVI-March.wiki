@@ -4,4 +4,6 @@
 
 [Experiments to Run](https://github.com/hokiespurs/USVI-March/wiki/Experiments)
 
-[Data Folder Structure](https://github.com/hokiespurs/USVI-March/wiki/DataStructure)
+[Field Data Folder Structure](https://github.com/hokiespurs/USVI-March/wiki/DataStructure)
+
+[Fieldwork Checklist](https://github.com/hokiespurs/USVI-March/wiki/fieldworkchecklist)
