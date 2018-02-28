@@ -1,5 +1,7 @@
 ## USVI-March
 
-[Shipping Stuff]()
-[Experiments to Run]()
-[Data Folder Structure]()
+[Shipping Stuff](https://github.com/hokiespurs/USVI-March/wiki/Shipping)
+
+[Experiments to Run](https://github.com/hokiespurs/USVI-March/wiki/Experiments)
+
+[Data Folder Structure](https://github.com/hokiespurs/USVI-March/wiki/DataStructure)
